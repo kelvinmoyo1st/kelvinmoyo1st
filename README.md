@@ -2,38 +2,36 @@
 
 # Kelvin Moyo
 
-### Java Backend Engineer · Final-year CSE · Class of 2027
+**Java Backend Engineer · Final-year CSE · Class of 2027**
 
-**I build backend services where money and messages must not be lost or duplicated.**
+I build backend services that stay correct under concurrency and failure,<br>
+with a deep interest in fintech.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/kelvin-moyo-6807ba421)
-[![Email](https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kelvinmoyo1st@gmail.com)
+[LinkedIn](https://linkedin.com/in/kelvin-moyo-6807ba421) · [Email](mailto:kelvinmoyo1st@gmail.com)
 
 </div>
-
----
 
 ## Featured projects
 
 ### 🏦 [Banking REST API](https://github.com/kelvinmoyo1st/banking-api)
-Accounts, deposits, withdrawals and transfers that stay correct under concurrency.
 
-- Pessimistic row locking in lowest-ID-first order, backed by race and deadlock tests
-- Double-entry ledger, append-only audit trail and idempotent retries
-- JWT auth with role and ownership checks · 68 automated tests
+**Money movement that stays correct when requests collide.**
+
+- **No lost updates or deadlocks:** pessimistic row locking in lowest-ID-first order, with tests that fail if the fix is removed
+- **Traceable and retry-safe:** double-entry ledger, append-only audit trail and idempotency keys
+- **Secured and tested:** JWT auth, role and ownership checks, 68 automated tests
 
 `Java` `Spring Boot` `Spring Security` `PostgreSQL` `Flyway` `Docker`
 
 ### 📦 [Koru Microservices](https://github.com/kelvinmoyo1st/koru-microservices)
-Event-driven order and notification services, each with its own database.
 
-- Transactional outbox so order events are retried until delivered
-- Idempotent consumer, tested by replaying messages against a real Kafka broker
-- Runs on Docker Compose and minikube, with an end-to-end test
+**Event-driven order and notification services, each with its own database.**
+
+- **Reliable publishing:** a transactional outbox retries order events until delivered
+- **Duplicate-safe consuming:** an idempotent consumer, tested by replaying messages against a real Kafka broker
+- **Runs end to end:** Docker Compose and minikube, with a cross-service test on Compose
 
 `Java` `Spring Boot` `Apache Kafka` `PostgreSQL` `Kubernetes`
-
----
 
 ## Tech stack
 
@@ -47,12 +45,9 @@ Event-driven order and notification services, each with its own database.
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-</div>
-
 ---
 
-<div align="center">
-
-🎓 B.Tech CSE, Aditya College of Engineering and Technology · Open to SDE opportunities · Willing to relocate
+🎓 B.Tech CSE, Aditya College of Engineering and Technology<br>
+Open to software engineering internships and graduate roles · Willing to relocate
 
 </div>
