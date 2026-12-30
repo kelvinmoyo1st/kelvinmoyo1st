@@ -1,21 +1,23 @@
 <div align="center">
 
-# Kelvin Moyo
+<img src="./header.svg" alt="Kelvin Moyo, Java Backend Engineer. Built to hold under pressure." width="100%">
 
-**Java Backend Engineer · Final-year CSE · Class of 2027**
+**Final-year CSE · Class of 2027**
 
-I build backend services that stay correct under concurrency and failure,<br>
-with a deep interest in fintech.
+I don't stop at "it works". I push my services with race conditions, duplicate messages<br>
+and retries until I can trust them. Next goal: doing that for real users, in fintech.
 
 [LinkedIn](https://linkedin.com/in/kelvin-moyo-6807ba421) · [Email](mailto:kelvinmoyo1st@gmail.com)
 
 </div>
 
-## Featured projects
+<img src="./divider.svg" alt="" width="100%">
+
+## What I've built
 
 ### 🏦 [Banking REST API](https://github.com/kelvinmoyo1st/banking-api)
 
-**Money movement that stays correct when requests collide.**
+**Every balance has to be right, even when requests collide.**
 
 - **No lost updates or deadlocks:** pessimistic row locking in lowest-ID-first order, with tests that fail if the fix is removed
 - **Traceable and retry-safe:** double-entry ledger, append-only audit trail and idempotency keys
@@ -25,7 +27,7 @@ with a deep interest in fintech.
 
 ### 📦 [Koru Microservices](https://github.com/kelvinmoyo1st/koru-microservices)
 
-**Event-driven order and notification services, each with its own database.**
+**An order placed must be an order heard. Two services, two databases, one reliable flow.**
 
 - **Reliable publishing:** a transactional outbox retries order events until delivered
 - **Duplicate-safe consuming:** an idempotent consumer, tested by replaying messages against a real Kafka broker
@@ -33,7 +35,9 @@ with a deep interest in fintech.
 
 `Java` `Spring Boot` `Apache Kafka` `PostgreSQL` `Kubernetes`
 
-## Tech stack
+<img src="./divider.svg" alt="" width="100%">
+
+## My toolkit
 
 <div align="center">
 
@@ -48,6 +52,6 @@ with a deep interest in fintech.
 ---
 
 🎓 B.Tech CSE, Aditya College of Engineering and Technology<br>
-Open to software engineering internships and graduate roles · Willing to relocate
+**Ready for software engineering internships and graduate roles · Willing to relocate**
 
 </div>
